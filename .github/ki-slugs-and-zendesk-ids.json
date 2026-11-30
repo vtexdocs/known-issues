@@ -2456,6 +2456,11 @@
   },
   {
     "locale": "en",
+    "slug": "delivery-option-reverts-to-the-cheapest-one-in-split-carts-when-lean-shipping-is-enabled",
+    "internalReference": 1490046
+  },
+  {
+    "locale": "en",
     "slug": "delivery-options-and-prices-are-not-always-shown-in-shopping-gift-list",
     "internalReference": 334500
   },
@@ -12181,6 +12186,11 @@
   },
   {
     "locale": "es",
+    "slug": "la-opcion-de-envio-vuelve-a-ser-la-mas-barata-en-los-carritos-divididos-cuando-se-habilita-lean-shipping",
+    "internalReference": 1490046
+  },
+  {
+    "locale": "es",
     "slug": "la-opcion-de-recogida-en-tienda-y-la-de-entrega-a-domicilio-en-el-mismo-carrito-no-funcionan-correctamente",
     "internalReference": 482256
   },
@@ -20973,6 +20983,11 @@
     "locale": "pt",
     "slug": "a-opcao-de-entrega-programada-nao-aparece-no-carrinho-se-o-envio-simplificado-estiver-desativado-e-o-item-tiver-os-dois-tipos-de-entrega",
     "internalReference": 394943
+  },
+  {
+    "locale": "pt",
+    "slug": "a-opcao-de-entrega-volta-a-ser-a-mais-barata-em-carrinhos-divididos-quando-o-envio-simplificado-esta-ativado",
+    "internalReference": 1490046
   },
   {
     "locale": "pt",
