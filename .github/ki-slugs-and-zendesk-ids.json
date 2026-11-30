@@ -5446,6 +5446,11 @@
   },
   {
     "locale": "en",
+    "slug": "facebook-outofstock-products-appear-incomplete-in-the-facebook-catalog",
+    "internalReference": 1490278
+  },
+  {
+    "locale": "en",
     "slug": "facebook-review-your-account-permission-on-facebook-error-requires-support-to-remove-the-integration-authentication",
     "internalReference": 1481964
   },
@@ -14813,6 +14818,11 @@
     "locale": "es",
     "slug": "facebook-el-error-revisa-los-permisos-de-tu-cuenta-en-facebook-requiere-asistencia-para-eliminar-la-autenticacion-de-integracion",
     "internalReference": 1481964
+  },
+  {
+    "locale": "es",
+    "slug": "facebook-los-productos-agotados-aparecen-incompletos-en-el-catalogo-de-facebook",
+    "internalReference": 1490278
   },
   {
     "locale": "es",
@@ -24188,6 +24198,11 @@
     "locale": "pt",
     "slug": "facebook-o-erro-revise-as-permissoes-da-sua-conta-no-facebook-requer-suporte-para-remover-a-autenticacao-de-integracao",
     "internalReference": 1481964
+  },
+  {
+    "locale": "pt",
+    "slug": "facebook-produtos-fora-de-estoque-aparecem-incompletos-no-catalogo-do-facebook",
+    "internalReference": 1490278
   },
   {
     "locale": "pt",
