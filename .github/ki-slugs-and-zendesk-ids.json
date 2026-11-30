@@ -8866,6 +8866,11 @@
   },
   {
     "locale": "en",
+    "slug": "failed-ssr-returns-empty-200-cached-with-normal-ttl-and-shared-etag",
+    "internalReference": 1490459
+  },
+  {
+    "locale": "en",
     "slug": "favicon-does-not-display-in-some-versions-of-google-chrome-mobile",
     "internalReference": 1139339
   },
@@ -18321,6 +18326,11 @@
   },
   {
     "locale": "es",
+    "slug": "el-ssr-fallido-devuelve-un-codigo-200-vacio-almacenado-en-cache-con-ttl-normal-y-etag-compartido",
+    "internalReference": 1490459
+  },
+  {
+    "locale": "es",
     "slug": "el-texto-de-inicio-de-sesion-en-la-tienda-no-se-traduce-mediante-el-editor-del-sitio",
     "internalReference": 911757
   },
@@ -27478,6 +27488,11 @@
     "locale": "pt",
     "slug": "a-criacao-e-a-exclusao-de-um-grande-numero-de-redirecionamentos-quebram-a-pagina-de-redirecionamentos",
     "internalReference": 1010392
+  },
+  {
+    "locale": "pt",
+    "slug": "a-falha-na-ssr-retorna-um-codigo-200-vazio-em-cache-com-ttl-normal-e-etag-compartilhado",
+    "internalReference": 1490459
   },
   {
     "locale": "pt",
