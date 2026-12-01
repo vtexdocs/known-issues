@@ -316,6 +316,11 @@
   },
   {
     "locale": "en",
+    "slug": "organization-search-by-custom-field-fails-when-the-custom-field-name-has-spaces",
+    "internalReference": 1491086
+  },
+  {
+    "locale": "en",
     "slug": "payment-terms-changes-not-applied-in-the-b2b-checkout-settings",
     "internalReference": 1019548
   },
@@ -9598,6 +9603,11 @@
     "locale": "es",
     "slug": "la-aplicacion-de-permisos-de-storefront-establece-documenttype-como-cpf",
     "internalReference": 798330
+  },
+  {
+    "locale": "es",
+    "slug": "la-busqueda-de-organizaciones-por-campo-personalizado-falla-cuando-el-nombre-del-campo-personalizado-contiene-espacios",
+    "internalReference": 1491086
   },
   {
     "locale": "es",
@@ -18933,6 +18943,11 @@
     "locale": "pt",
     "slug": "a-personalizacao-da-barra-superior-e-a-mensagem-de-organizacao-inativa-nao-funcionam",
     "internalReference": 1485873
+  },
+  {
+    "locale": "pt",
+    "slug": "a-pesquisa-de-organizacoes-por-campo-personalizado-falha-quando-o-nome-do-campo-personalizado-contem-espacos",
+    "internalReference": 1491086
   },
   {
     "locale": "pt",
