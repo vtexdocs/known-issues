@@ -3,14 +3,14 @@ title: 'Facebook El error "Revisa los permisos de tu cuenta en Facebook" requier
 slug: facebook-el-error-revisa-los-permisos-de-tu-cuenta-en-facebook-requiere-asistencia-para-eliminar-la-autenticacion-de-integracion
 status: PUBLISHED
 createdAt: 2026-11-06T15:09:21.000Z
-updatedAt: 2026-11-06T15:10:03.000Z
+updatedAt: 2026-12-01T20:22:53.000Z
 contentType: knownIssue
 productTeam: Marketplace Out
 author: 2mXZkbi0oi061KicTExNjo
 tag: Marketplace Out
 slugEN: facebook-review-your-account-permission-on-facebook-error-requires-support-to-remove-the-integration-authentication
 locale: es
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1481964
 ---
 
