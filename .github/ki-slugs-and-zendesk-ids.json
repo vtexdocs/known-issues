@@ -10606,11 +10606,6 @@
   },
   {
     "locale": "es",
-    "slug": "la-api-insertar-archivo-sku-no-acepta-url-de-servidores-que-requieren-el-encabezado-useragent",
-    "internalReference": 1069222
-  },
-  {
-    "locale": "es",
     "slug": "la-api-de-insercion-de-archivos-sku-puede-generar-imagenes-duplicadas-si-falla",
     "internalReference": 1425160
   },
@@ -10653,6 +10648,11 @@
     "locale": "es",
     "slug": "la-api-get-sku-by-ean-solo-devuelve-las-sku-activas",
     "internalReference": 699007
+  },
+  {
+    "locale": "es",
+    "slug": "la-api-insertar-archivo-sku-no-acepta-url-de-servidores-que-requieren-el-encabezado-useragent",
+    "internalReference": 1069222
   },
   {
     "locale": "es",
