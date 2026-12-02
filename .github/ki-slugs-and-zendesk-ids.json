@@ -691,6 +691,11 @@
   },
   {
     "locale": "en",
+    "slug": "attachments-linked-to-many-skus-can-fail-due-to-timeouts",
+    "internalReference": 1491544
+  },
+  {
+    "locale": "en",
     "slug": "auto-approve-api-accepts-any-values",
     "internalReference": 713704
   },
@@ -1596,7 +1601,7 @@
   },
   {
     "locale": "en",
-    "slug": "products-can-enter-inactive-state-despite-all-skus-being-inactive",
+    "slug": "products-can-enter-inactive-state-despite-all-skus-being-active",
     "internalReference": 1480822
   },
   {
@@ -11066,6 +11071,11 @@
   },
   {
     "locale": "es",
+    "slug": "los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados",
+    "internalReference": 1491544
+  },
+  {
+    "locale": "es",
     "slug": "los-campos-de-texto-de-dimension-se-deseleccionan-durante-la-creacion-de-sku",
     "internalReference": 786048
   },
@@ -11136,7 +11146,7 @@
   },
   {
     "locale": "es",
-    "slug": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-inactivos",
+    "slug": "los-productos-pueden-entrar-en-estado-inactivo-a-pesar-de-que-todos-los-sku-esten-activos",
     "internalReference": 1480822
   },
   {
@@ -19781,6 +19791,11 @@
   },
   {
     "locale": "pt",
+    "slug": "anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite",
+    "internalReference": 1491544
+  },
+  {
+    "locale": "pt",
     "slug": "ao-exportar-imagens-de-skus-para-contas-que-comecam-com-h-t-ou-p-esse-caractere-e-cortado-nas-linhas-url-da-imagem",
     "internalReference": 919199
   },
@@ -20556,7 +20571,7 @@
   },
   {
     "locale": "pt",
-    "slug": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-inativos",
+    "slug": "os-produtos-podem-entrar-em-estado-inativo-mesmo-que-todos-os-skus-estejam-ativos",
     "internalReference": 1480822
   },
   {
