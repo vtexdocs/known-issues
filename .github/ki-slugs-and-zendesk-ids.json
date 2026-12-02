@@ -9136,6 +9136,11 @@
   },
   {
     "locale": "en",
+    "slug": "scheduled-site-editor-content-can-take-hours-to-appear-on-the-storefront-after-its-start-date",
+    "internalReference": 1491333
+  },
+  {
+    "locale": "en",
     "slug": "scroll-issues-when-swiping-in-mobile-in-quick-view-when-theres-a-slider-layout-on-background",
     "internalReference": 985097
   },
@@ -18198,6 +18203,11 @@
     "locale": "es",
     "slug": "el-componente-selector-de-cantidad-no-vuelve-al-valor-limite-cuando-el-usuario-hace-clic-rapidamente",
     "internalReference": 659909
+  },
+  {
+    "locale": "es",
+    "slug": "el-contenido-programado-del-editor-del-sitio-puede-tardar-horas-en-aparecer-en-la-tienda-despues-de-su-fecha-de-inicio",
+    "internalReference": 1491333
   },
   {
     "locale": "es",
@@ -27783,6 +27793,11 @@
     "locale": "pt",
     "slug": "o-componente-seletor-de-quantidade-nao-retorna-ao-valor-limite-quando-o-usuario-clica-rapidamente",
     "internalReference": 659909
+  },
+  {
+    "locale": "pt",
+    "slug": "o-conteudo-agendado-do-editor-do-site-pode-levar-horas-para-aparecer-na-loja-apos-a-data-de-inicio",
+    "internalReference": 1491333
   },
   {
     "locale": "pt",
