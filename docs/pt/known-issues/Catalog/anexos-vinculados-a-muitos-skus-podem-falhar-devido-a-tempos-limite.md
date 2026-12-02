@@ -3,7 +3,7 @@ title: 'Anexos vinculados a muitos SKUs podem falhar devido a tempos limite.'
 slug: anexos-vinculados-a-muitos-skus-podem-falhar-devido-a-tempos-limite
 status: PUBLISHED
 createdAt: 2026-12-02T22:09:23.000Z
-updatedAt: 2026-12-02T22:09:23.000Z
+updatedAt: 2026-12-02T22:10:02.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
