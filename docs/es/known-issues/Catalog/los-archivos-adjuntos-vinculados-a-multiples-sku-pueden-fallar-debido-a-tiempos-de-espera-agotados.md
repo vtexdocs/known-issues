@@ -3,7 +3,7 @@ title: 'Los archivos adjuntos vinculados a múltiples SKU pueden fallar debido a
 slug: los-archivos-adjuntos-vinculados-a-multiples-sku-pueden-fallar-debido-a-tiempos-de-espera-agotados
 status: PUBLISHED
 createdAt: 2026-12-02T22:09:23.000Z
-updatedAt: 2026-12-02T22:09:23.000Z
+updatedAt: 2026-12-02T22:10:02.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
