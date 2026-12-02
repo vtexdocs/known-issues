@@ -3,7 +3,7 @@ title: 'Alterar o nome de um anexo não o atualizará.'
 slug: alterar-o-nome-de-um-anexo-nao-o-atualizara
 status: PUBLISHED
 createdAt: 2026-12-02T22:37:18.000Z
-updatedAt: 2026-12-02T22:37:18.000Z
+updatedAt: 2026-12-02T22:38:09.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
