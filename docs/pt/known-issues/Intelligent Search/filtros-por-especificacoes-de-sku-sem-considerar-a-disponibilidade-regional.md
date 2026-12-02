@@ -3,14 +3,14 @@ title: 'Filtros por especificações de SKU, sem considerar a disponibilidade re
 slug: filtros-por-especificacoes-de-sku-sem-considerar-a-disponibilidade-regional
 status: PUBLISHED
 createdAt: 2024-06-05T23:52:38.000Z
-updatedAt: 2026-10-13T18:59:09.000Z
+updatedAt: 2026-12-02T19:46:42.000Z
 contentType: knownIssue
 productTeam: Intelligent Search
 author: 2mXZkbi0oi061KicTExNjo
 tag: Intelligent Search
 slugEN: filters-by-sku-specifications-not-considering-regionalized-availability
 locale: pt
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1045111
 ---
 
