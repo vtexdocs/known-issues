@@ -3,7 +3,7 @@ title: "Changing an attachment name won't update it"
 slug: changing-an-attachment-name-wont-update-it
 status: PUBLISHED
 createdAt: 2026-12-02T22:37:18.000Z
-updatedAt: 2026-12-02T22:37:18.000Z
+updatedAt: 2026-12-02T22:38:09.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
