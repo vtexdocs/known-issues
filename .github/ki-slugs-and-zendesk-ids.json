@@ -946,6 +946,11 @@
   },
   {
     "locale": "en",
+    "slug": "changing-an-attachment-name-wont-update-it",
+    "internalReference": 1491587
+  },
+  {
+    "locale": "en",
     "slug": "changing-the-order-of-a-sku-specification-on-the-admin-could-make-the-page-not-work-correctly",
     "internalReference": 460329
   },
@@ -10068,6 +10073,11 @@
     "locale": "es",
     "slug": "buscacep-no-funciona-en-el-formulario-de-creacion-de-listas-de-regalos",
     "internalReference": 342418
+  },
+  {
+    "locale": "es",
+    "slug": "cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara",
+    "internalReference": 1491587
   },
   {
     "locale": "es",
@@ -19788,6 +19798,11 @@
     "locale": "pt",
     "slug": "alterar-a-ordem-de-uma-especificacao-de-sku-no-admin-pode-fazer-a-pagina-nao-funcionar-corretamente",
     "internalReference": 460329
+  },
+  {
+    "locale": "pt",
+    "slug": "alterar-o-nome-de-um-anexo-nao-o-atualizara",
+    "internalReference": 1491587
   },
   {
     "locale": "pt",
