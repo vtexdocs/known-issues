@@ -3,7 +3,7 @@ title: 'Cambiar el nombre de un archivo adjunto no lo actualizará.'
 slug: cambiar-el-nombre-de-un-archivo-adjunto-no-lo-actualizara
 status: PUBLISHED
 createdAt: 2026-12-02T22:37:18.000Z
-updatedAt: 2026-12-02T22:37:18.000Z
+updatedAt: 2026-12-02T22:38:09.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
