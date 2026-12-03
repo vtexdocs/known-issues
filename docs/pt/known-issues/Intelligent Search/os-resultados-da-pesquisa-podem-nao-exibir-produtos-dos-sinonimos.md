@@ -3,14 +3,14 @@ title: 'Os resultados da pesquisa podem não exibir produtos dos sinônimos.'
 slug: os-resultados-da-pesquisa-podem-nao-exibir-produtos-dos-sinonimos
 status: PUBLISHED
 createdAt: 2026-11-06T22:59:57.000Z
-updatedAt: 2026-11-06T22:59:57.000Z
+updatedAt: 2026-12-03T23:14:37.000Z
 contentType: knownIssue
 productTeam: Intelligent Search
 author: 2mXZkbi0oi061KicTExNjo
 tag: Intelligent Search
 slugEN: search-results-may-not-display-products-from-the-synonyms
 locale: pt
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1482294
 ---
 
