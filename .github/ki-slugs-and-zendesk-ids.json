@@ -4801,6 +4801,11 @@
   },
   {
     "locale": "en",
+    "slug": "search-result-fetchmore-skips-products-on-the-first-page-when-maxitemsperpage-is-greater-than-initial-item-limit",
+    "internalReference": 1492109
+  },
+  {
+    "locale": "en",
     "slug": "search-result-may-not-display-the-facet-sellername-on-multilanguage-stores-in-additional-locales",
     "internalReference": 1186137
   },
@@ -13823,6 +13828,11 @@
     "locale": "es",
     "slug": "el-rango-de-precios-de-la-api-de-facets-no-se-corresponde-con-los-resultados-de-la-busqueda",
     "internalReference": 997121
+  },
+  {
+    "locale": "es",
+    "slug": "el-resultado-de-busqueda-fetchmore-omite-los-productos-de-la-primera-pagina-cuando-maxitemsperpage-es-mayor-que-el-limite-inicial-de-elementos",
+    "internalReference": 1492109
   },
   {
     "locale": "es",
@@ -23528,6 +23538,11 @@
     "locale": "pt",
     "slug": "o-relatorio-de-analise-de-pesquisa-aponta-divergencias-entre-as-versoes-com-e-sem-metricas-de-funil",
     "internalReference": 980297
+  },
+  {
+    "locale": "pt",
+    "slug": "o-resultado-da-pesquisa-fetchmore-ignora-produtos-na-primeira-pagina-quando-maxitemsperpage-e-maior-que-o-limite-inicial-de-itens",
+    "internalReference": 1492109
   },
   {
     "locale": "pt",
