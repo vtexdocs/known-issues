@@ -7126,7 +7126,7 @@
   },
   {
     "locale": "en",
-    "slug": "partial-cancellation-not-refunded-when-the-shoppers-return-overwrites-the-autosettlement",
+    "slug": "partial-cancellation-not-refunded-after-automatic-capture",
     "internalReference": 1492577
   },
   {
@@ -15816,6 +15816,11 @@
   },
   {
     "locale": "es",
+    "slug": "cancelacion-parcial-no-reembolsable-tras-captura-automatica",
+    "internalReference": 1492577
+  },
+  {
+    "locale": "es",
     "slug": "collection-functionality-doesnt-work-on-giftcard",
     "internalReference": 319349
   },
@@ -16823,11 +16828,6 @@
     "locale": "es",
     "slug": "no-se-pueden-cancelar-las-transacciones-que-han-cambiado-la-configuracion-de-la-division-del-pago",
     "internalReference": 364382
-  },
-  {
-    "locale": "es",
-    "slug": "no-se-reembolsa-la-cancelacion-parcial-cuando-la-devolucion-del-comprador-sobrescribe-el-pago-automatico",
-    "internalReference": 1492577
   },
   {
     "locale": "es",
@@ -25521,6 +25521,11 @@
   },
   {
     "locale": "pt",
+    "slug": "cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica",
+    "internalReference": 1492577
+  },
+  {
+    "locale": "pt",
     "slug": "cartao-salvo-em-cobranding-com-id-incorreta-do-sistema-de-pagamento",
     "internalReference": 833400
   },
@@ -25958,11 +25963,6 @@
     "locale": "pt",
     "slug": "o-campo-valor-a-ser-utilizado-do-cartaopresente-nao-permite-que-o-usuario-altere-o-valor-quando-a-moeda-nao-possui-casas-decimais",
     "internalReference": 339664
-  },
-  {
-    "locale": "pt",
-    "slug": "o-cancelamento-parcial-nao-sera-reembolsado-quando-a-devolucao-do-cliente-substituir-o-pagamento-automatico",
-    "internalReference": 1492577
   },
   {
     "locale": "pt",
