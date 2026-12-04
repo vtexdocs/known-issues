@@ -3,7 +3,7 @@ title: 'Cancelamentos parciais não são reembolsáveis ​​após a captura au
 slug: cancelamentos-parciais-nao-sao-reembolsaveis-apos-a-captura-automatica
 status: PUBLISHED
 createdAt: 2026-12-04T21:29:31.000Z
-updatedAt: 2026-12-04T21:35:58.000Z
+updatedAt: 2026-12-04T21:37:56.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
