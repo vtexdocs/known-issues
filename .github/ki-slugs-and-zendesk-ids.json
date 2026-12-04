@@ -7266,6 +7266,11 @@
   },
   {
     "locale": "en",
+    "slug": "refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid",
+    "internalReference": 1492473
+  },
+  {
+    "locale": "en",
     "slug": "regex-conflict-causes-us-to-misidentify-the-cards-brand",
     "internalReference": 316213
   },
@@ -16946,6 +16951,11 @@
   },
   {
     "locale": "es",
+    "slug": "reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid",
+    "internalReference": 1492473
+  },
+  {
+    "locale": "es",
     "slug": "registros-que-indican-que-hubo-un-reembolso-pero-debido-a-un-error-por-parte-del-adquirente-la-anulacion-no-se-produce-realmente",
     "internalReference": 545331
   },
@@ -26343,6 +26353,11 @@
     "locale": "pt",
     "slug": "reembolso-incorreto-para-compras-com-3-metodos-de-pagamento-um-deles-e-gc",
     "internalReference": 464837
+  },
+  {
+    "locale": "pt",
+    "slug": "reembolsos-da-mesma-operacao-enviados-ao-conector-com-o-mesmo-requestid",
+    "internalReference": 1492473
   },
   {
     "locale": "pt",
