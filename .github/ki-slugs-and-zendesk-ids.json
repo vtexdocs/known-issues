@@ -9036,6 +9036,11 @@
   },
   {
     "locale": "en",
+    "slug": "pdp-served-from-cdn-cache-ignores-skuid",
+    "internalReference": 1492392
+  },
+  {
+    "locale": "en",
     "slug": "performance-flag-affecting-product-grid-in-plp",
     "internalReference": 1251266
   },
@@ -18333,6 +18338,11 @@
     "locale": "es",
     "slug": "el-modulo-cms-redirects-abre-las-paginas-redirigidas-cuando-tienen-una-cadena-de-consulta-bindingaddress",
     "internalReference": 1115321
+  },
+  {
+    "locale": "es",
+    "slug": "el-pdp-servido-desde-la-cache-de-cdn-ignora-el-skuid",
+    "internalReference": 1492392
   },
   {
     "locale": "es",
@@ -27983,6 +27993,11 @@
     "locale": "pt",
     "slug": "o-pdp-nao-carrega-quando-caracteres-especiais-sao-passados-no-link",
     "internalReference": 770893
+  },
+  {
+    "locale": "pt",
+    "slug": "o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid",
+    "internalReference": 1492392
   },
   {
     "locale": "pt",
