@@ -7126,6 +7126,11 @@
   },
   {
     "locale": "en",
+    "slug": "partial-cancellation-not-refunded-when-the-shoppers-return-overwrites-the-autosettlement",
+    "internalReference": 1492577
+  },
+  {
+    "locale": "en",
     "slug": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
     "internalReference": 1480709
   },
@@ -16821,6 +16826,11 @@
   },
   {
     "locale": "es",
+    "slug": "no-se-reembolsa-la-cancelacion-parcial-cuando-la-devolucion-del-comprador-sobrescribe-el-pago-automatico",
+    "internalReference": 1492577
+  },
+  {
+    "locale": "es",
     "slug": "nps-no-aceptamos-respuestas-con-mas-de-65-536-caracteres",
     "internalReference": 317389
   },
@@ -25948,6 +25958,11 @@
     "locale": "pt",
     "slug": "o-campo-valor-a-ser-utilizado-do-cartaopresente-nao-permite-que-o-usuario-altere-o-valor-quando-a-moeda-nao-possui-casas-decimais",
     "internalReference": 339664
+  },
+  {
+    "locale": "pt",
+    "slug": "o-cancelamento-parcial-nao-sera-reembolsado-quando-a-devolucao-do-cliente-substituir-o-pagamento-automatico",
+    "internalReference": 1492577
   },
   {
     "locale": "pt",
