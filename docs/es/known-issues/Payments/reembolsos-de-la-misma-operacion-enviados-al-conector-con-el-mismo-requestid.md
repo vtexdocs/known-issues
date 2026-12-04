@@ -3,7 +3,7 @@ title: 'Reembolsos de la misma operación enviados al conector con el mismo requ
 slug: reembolsos-de-la-misma-operacion-enviados-al-conector-con-el-mismo-requestid
 status: PUBLISHED
 createdAt: 2026-12-04T20:11:22.000Z
-updatedAt: 2026-12-04T20:11:22.000Z
+updatedAt: 2026-12-04T20:15:03.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
