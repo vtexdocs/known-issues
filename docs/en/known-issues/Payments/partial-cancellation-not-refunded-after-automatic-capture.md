@@ -3,7 +3,7 @@ title: 'Partial cancellation not refunded after automatic capture'
 slug: partial-cancellation-not-refunded-after-automatic-capture
 status: PUBLISHED
 createdAt: 2026-12-04T21:29:31.000Z
-updatedAt: 2026-12-04T21:35:58.000Z
+updatedAt: 2026-12-04T21:37:56.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
