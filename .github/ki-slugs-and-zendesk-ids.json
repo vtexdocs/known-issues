@@ -6021,7 +6021,7 @@
   },
   {
     "locale": "en",
-    "slug": "orders-stuck-in-verifying-invoice",
+    "slug": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
     "internalReference": 1465086
   },
   {
@@ -15591,7 +15591,7 @@
   },
   {
     "locale": "es",
-    "slug": "pedidos-atascados-en-verificando-factura",
+    "slug": "pedidos-atascados-en-verificando-factura-o-cancelar-y-facturado-por-el-vendedor",
     "internalReference": 1465086
   },
   {
@@ -25056,7 +25056,7 @@
   },
   {
     "locale": "pt",
-    "slug": "pedidos-presos-em-verificando-fatura",
+    "slug": "pedidos-presos-em-verificando-fatura-ou-cancelar-e-o-vendedor-ja-foi-faturado",
     "internalReference": 1465086
   },
   {
