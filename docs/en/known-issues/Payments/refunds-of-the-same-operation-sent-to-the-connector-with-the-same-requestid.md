@@ -3,7 +3,7 @@ title: 'Refunds of the same operation sent to the connector with the same reques
 slug: refunds-of-the-same-operation-sent-to-the-connector-with-the-same-requestid
 status: PUBLISHED
 createdAt: 2026-12-04T20:11:22.000Z
-updatedAt: 2026-12-04T20:11:22.000Z
+updatedAt: 2026-12-04T20:15:03.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
