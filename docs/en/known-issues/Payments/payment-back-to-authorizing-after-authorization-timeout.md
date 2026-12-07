@@ -3,7 +3,7 @@ title: 'Payment back to Authorizing after authorization timeout'
 slug: payment-back-to-authorizing-after-authorization-timeout
 status: PUBLISHED
 createdAt: 2026-12-07T19:16:14.000Z
-updatedAt: 2026-12-07T19:16:14.000Z
+updatedAt: 2026-12-07T19:21:50.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
