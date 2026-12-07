@@ -7131,6 +7131,11 @@
   },
   {
     "locale": "en",
+    "slug": "payment-back-to-authorizing-after-authorization-timeout",
+    "internalReference": 1493318
+  },
+  {
+    "locale": "en",
     "slug": "payment-cancellation-delayed-over-one-hour-after-antifraud-rejection-in-native-split-transactions",
     "internalReference": 1480709
   },
@@ -16946,6 +16951,11 @@
   },
   {
     "locale": "es",
+    "slug": "reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion",
+    "internalReference": 1493318
+  },
+  {
+    "locale": "es",
     "slug": "reembolso-incorrecto-de-las-compras-con-3-metodos-de-pago-uno-de-ellos-es-gc",
     "internalReference": 464837
   },
@@ -26228,6 +26238,11 @@
     "locale": "pt",
     "slug": "pagamento-de-credito-ao-cliente-recusado-no-aplicativo-de-vendas-quando-existe-uma-conta-encerrada-para-o-mesmo-documento",
     "internalReference": 1465432
+  },
+  {
+    "locale": "pt",
+    "slug": "pagamento-devolvido-apos-o-tempo-limite-de-autorizacao",
+    "internalReference": 1493318
   },
   {
     "locale": "pt",
