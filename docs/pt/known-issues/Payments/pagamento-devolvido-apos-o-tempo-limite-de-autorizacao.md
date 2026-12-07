@@ -3,7 +3,7 @@ title: 'Pagamento devolvido após o tempo limite de autorização.'
 slug: pagamento-devolvido-apos-o-tempo-limite-de-autorizacao
 status: PUBLISHED
 createdAt: 2026-12-07T19:16:14.000Z
-updatedAt: 2026-12-07T19:16:14.000Z
+updatedAt: 2026-12-07T19:21:50.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
