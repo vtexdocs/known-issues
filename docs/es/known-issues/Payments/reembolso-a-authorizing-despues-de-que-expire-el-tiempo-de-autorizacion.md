@@ -3,7 +3,7 @@ title: 'Reembolso a Authorizing después de que expire el tiempo de autorizació
 slug: reembolso-a-authorizing-despues-de-que-expire-el-tiempo-de-autorizacion
 status: PUBLISHED
 createdAt: 2026-12-07T19:16:14.000Z
-updatedAt: 2026-12-07T19:16:14.000Z
+updatedAt: 2026-12-07T19:21:50.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
