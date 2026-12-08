@@ -7046,6 +7046,11 @@
   },
   {
     "locale": "en",
+    "slug": "negative-split-amount-after-partial-cancellation-in-multicard-payments",
+    "internalReference": 1493881
+  },
+  {
+    "locale": "en",
     "slug": "nps-we-arent-accepting-response-with-more-than-65536-characters",
     "internalReference": 317389
   },
@@ -16233,6 +16238,11 @@
     "locale": "es",
     "slug": "gift-card-hub-esta-anadiendo-una-barra-invertida-extra-al-llamar-a-los-proveedores",
     "internalReference": 669575
+  },
+  {
+    "locale": "es",
+    "slug": "importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas",
+    "internalReference": 1493881
   },
   {
     "locale": "es",
@@ -26573,6 +26583,11 @@
     "locale": "pt",
     "slug": "transacoes-retidas-em-autorizacao-pendente-apos-aprovacao",
     "internalReference": 1344365
+  },
+  {
+    "locale": "pt",
+    "slug": "valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes",
+    "internalReference": 1493881
   },
   {
     "locale": "pt",
