@@ -3,7 +3,7 @@ title: 'Valor negativo dividido após cancelamento parcial em pagamentos com vá
 slug: valor-negativo-dividido-apos-cancelamento-parcial-em-pagamentos-com-varios-cartoes
 status: PUBLISHED
 createdAt: 2026-12-08T23:21:01.000Z
-updatedAt: 2026-12-08T23:21:01.000Z
+updatedAt: 2026-12-08T23:26:21.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
