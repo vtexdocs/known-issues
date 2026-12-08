@@ -2616,6 +2616,11 @@
   },
   {
     "locale": "en",
+    "slug": "installments-options-persistence-after-items-removal-even-with-cart-value-0",
+    "internalReference": 1493893
+  },
+  {
+    "locale": "en",
     "slug": "interacting-with-the-address-component-while-some-data-on-the-ui-is-still-in-a-loading-state-changes-the-address-insertion-mode",
     "internalReference": 423811
   },
@@ -12401,6 +12406,11 @@
   },
   {
     "locale": "es",
+    "slug": "las-opciones-de-pago-a-plazos-se-mantienen-despues-de-eliminar-articulos-incluso-con-un-valor-de-carrito-de-0",
+    "internalReference": 1493893
+  },
+  {
+    "locale": "es",
     "slug": "las-opciones-de-pup-no-cambian-al-cambiar-el-codigo-postal-en-las-tiendas-sin-configuracion-de-geoposicionamiento",
     "internalReference": 648604
   },
@@ -21313,6 +21323,11 @@
     "locale": "pt",
     "slug": "as-opcoes-de-envio-nao-sao-exibidas-no-carrinho-quando-ha-entrega-programada-e-o-lean-shipping-esta-ativado",
     "internalReference": 362685
+  },
+  {
+    "locale": "pt",
+    "slug": "as-opcoes-de-parcelamento-permanecem-validas-mesmo-apos-a-remocao-de-itens-mesmo-com-o-valor-do-carrinho-zerado",
+    "internalReference": 1493893
   },
   {
     "locale": "pt",
