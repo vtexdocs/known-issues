@@ -1481,7 +1481,7 @@
   },
   {
     "locale": "en",
-    "slug": "offers-management-sku-status-is-not-reliable-in-vtexvtex-integrations",
+    "slug": "offers-management-skus-interactions-are-not-stable",
     "internalReference": 745738
   },
   {
@@ -10341,11 +10341,6 @@
   },
   {
     "locale": "es",
-    "slug": "el-estado-de-la-sku-de-gestion-de-ofertas-no-es-fiable-en-las-integraciones-vtexvtex",
-    "internalReference": 745738
-  },
-  {
-    "locale": "es",
     "slug": "el-filtro-de-categorias-de-la-interfaz-de-usuario-de-la-coleccion-heredada-selecciona-productos-que-no-pertenecen-a-la-coleccion",
     "internalReference": 590934
   },
@@ -11058,6 +11053,11 @@
     "locale": "es",
     "slug": "las-funciones-los-que-vieron-esto-tambien-vieron-los-que-vieron-esto-tambien-compraron-y-los-que-compraron-esto-tambien-compraron-no-siempre-funcionan-como-se-espera",
     "internalReference": 712015
+  },
+  {
+    "locale": "es",
+    "slug": "las-interacciones-de-los-sku-de-gestion-de-ofertas-no-son-estables",
+    "internalReference": 745738
   },
   {
     "locale": "es",
@@ -19931,6 +19931,11 @@
   },
   {
     "locale": "pt",
+    "slug": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis",
+    "internalReference": 745738
+  },
+  {
+    "locale": "pt",
     "slug": "as-notificacoes-de-inventario-enviadas-ao-indexador-sao-armazenadas-em-cache",
     "internalReference": 914545
   },
@@ -20583,11 +20588,6 @@
     "locale": "pt",
     "slug": "o-slug-e-o-link-retornados-pela-api-de-facetas-do-catalogo-tem-formatos-diferentes",
     "internalReference": 998397
-  },
-  {
-    "locale": "pt",
-    "slug": "o-status-do-sku-de-gerenciamento-de-ofertas-nao-e-confiavel-nas-integracoes-vtexvtex",
-    "internalReference": 745738
   },
   {
     "locale": "pt",
