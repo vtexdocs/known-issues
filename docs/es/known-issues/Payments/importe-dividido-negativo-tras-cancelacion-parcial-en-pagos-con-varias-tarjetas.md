@@ -3,7 +3,7 @@ title: 'Importe dividido negativo tras cancelación parcial en pagos con varias 
 slug: importe-dividido-negativo-tras-cancelacion-parcial-en-pagos-con-varias-tarjetas
 status: PUBLISHED
 createdAt: 2026-12-08T23:21:01.000Z
-updatedAt: 2026-12-08T23:21:01.000Z
+updatedAt: 2026-12-08T23:26:21.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
