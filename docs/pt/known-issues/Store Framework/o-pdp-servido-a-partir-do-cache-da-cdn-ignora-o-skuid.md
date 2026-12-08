@@ -3,14 +3,14 @@ title: 'O PDP servido a partir do cache da CDN ignora o skuId.'
 slug: o-pdp-servido-a-partir-do-cache-da-cdn-ignora-o-skuid
 status: PUBLISHED
 createdAt: 2026-12-04T17:51:40.000Z
-updatedAt: 2026-12-04T17:51:40.000Z
+updatedAt: 2026-12-08T16:45:14.000Z
 contentType: knownIssue
 productTeam: Store Framework
 author: 2mXZkbi0oi061KicTExNjo
 tag: Store Framework
 slugEN: pdp-served-from-cdn-cache-ignores-skuid
 locale: pt
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1492392
 ---
 
