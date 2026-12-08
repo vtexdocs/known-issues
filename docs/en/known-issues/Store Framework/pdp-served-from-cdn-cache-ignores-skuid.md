@@ -3,14 +3,14 @@ title: 'PDP served from CDN cache ignores skuId'
 slug: pdp-served-from-cdn-cache-ignores-skuid
 status: PUBLISHED
 createdAt: 2026-12-04T17:51:40.000Z
-updatedAt: 2026-12-04T17:51:40.000Z
+updatedAt: 2026-12-08T16:45:14.000Z
 contentType: knownIssue
 productTeam: Store Framework
 author: 2mXZkbi0oi061KicTExNjo
 tag: Store Framework
 slugEN: pdp-served-from-cdn-cache-ignores-skuid
 locale: en
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1492392
 ---
 
