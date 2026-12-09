@@ -6961,6 +6961,11 @@
   },
   {
     "locale": "en",
+    "slug": "loyalty-credit-includes-only-one-cumulative-reward-value-promotion-values-overwritten-not-summed",
+    "internalReference": 1494080
+  },
+  {
+    "locale": "en",
     "slug": "main-account-is-being-selected-as-merchantname-in-the-subaccount-environment",
     "internalReference": 780767
   },
@@ -15943,6 +15948,11 @@
     "locale": "es",
     "slug": "el-conflicto-de-regex-hace-que-identifiquemos-mal-la-marca-de-las-tarjetas",
     "internalReference": 316213
+  },
+  {
+    "locale": "es",
+    "slug": "el-credito-de-fidelidad-incluye-solo-una-promocion-de-valor-de-recompensa-acumulativo-los-valores-se-sobrescriben-no-se-suman",
+    "internalReference": 1494080
   },
   {
     "locale": "es",
@@ -26063,6 +26073,11 @@
     "locale": "pt",
     "slug": "o-credito-ao-cliente-nao-mostra-as-parcelas-corretamente",
     "internalReference": 501730
+  },
+  {
+    "locale": "pt",
+    "slug": "o-credito-de-fidelidade-inclui-apenas-uma-promocao-de-recompensa-cumulativa-os-valores-sao-sobrescritos-nao-somados",
+    "internalReference": 1494080
   },
   {
     "locale": "pt",
