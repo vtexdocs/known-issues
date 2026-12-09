@@ -1,9 +1,15 @@
 name: Deduplicate Known Issues by Zendesk ID
 
 on:
-  schedule:
-    - cron: '0 9 * * 1'  # Every Monday at 09:00 UTC
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
   workflow_dispatch:
+
+concurrency:
+  group: dedupe-by-zendesk-id
+  cancel-in-progress: false
 
 jobs:
   dedupe:
@@ -31,15 +37,26 @@ jobs:
           git config user.name "vtex-known-issues[bot]"
           git config user.email "213649991+vtex-known-issues[bot]@users.noreply.github.com"
 
-      - name: Run deduplication script
-        run: node .github/scripts/dedupe-by-zendesk-id.js
-
-      - name: Commit and push if there are changes
+      - name: Run deduplication and push, retrying if main moved
+        # Another commit can land on main while this job runs, which makes the
+        # push non-fast-forward. On each attempt, sync to the latest main,
+        # re-run the dedupe from that state, and push again.
         run: |
-          if [[ -n "$(git status --porcelain)" ]]; then
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            node .github/scripts/dedupe-by-zendesk-id.js
+            if [[ -z "$(git status --porcelain)" ]]; then
+              echo "No duplicates found, nothing to commit."
+              exit 0
+            fi
             git add -A
             git commit -m "chore: remove duplicate known issues with same Zendesk ID"
-            git push origin main
-          else
-            echo "No duplicates found, nothing to commit."
-          fi
+            if git push origin main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt was rejected; retrying from latest main"
+            sleep $((attempt * 3))
+          done
+          echo "Could not push after 5 attempts"
+          exit 1
