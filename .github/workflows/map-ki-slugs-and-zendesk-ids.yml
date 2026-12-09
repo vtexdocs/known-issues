@@ -12,6 +12,10 @@ on:
       - 'docs/**'
   workflow_dispatch:
 
+concurrency:
+  group: map-ki-slugs-and-zendesk-ids
+  cancel-in-progress: false
+
 jobs:
   map-ki-slugs-and-zendesk-ids:
     runs-on: ubuntu-latest
@@ -29,7 +33,7 @@ jobs:
         with:
           node-version: '16'
           cache: 'npm'
-    
+
       - name: Install dependencies
         run: npm ci
 
@@ -38,17 +42,26 @@ jobs:
           git config user.name "vtex-known-issues[bot]"
           git config user.email "213649991+vtex-known-issues[bot]@users.noreply.github.com"
 
-      - name: Run script to map slugs and Zendesk IDs
+      - name: Run script and push, retrying if main moved
+        # Another commit can land on main while this job runs, which makes the
+        # push non-fast-forward. On each attempt, sync to the latest main,
+        # regenerate the mapping from that state, and push again.
         run: |
-          node .github/scripts/map-ki-slugs-and-zendesk-ids.js
-        continue-on-error: false
-
-      - name: Commit and push if there are changes
-        run: |
-          if [[ -n "$(git status --porcelain)" ]]; then
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            node .github/scripts/map-ki-slugs-and-zendesk-ids.js
+            if [[ -z "$(git status --porcelain)" ]]; then
+              echo "No changes to commit"
+              exit 0
+            fi
             git add .
             git commit -m "update: KI slugs and Zendesk IDs mapping"
-            git push origin main
-          else
-            echo "No changes to commit"
-          fi
+            if git push origin main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt was rejected; retrying from latest main"
+            sleep $((attempt * 3))
+          done
+          echo "Could not push after 5 attempts"
+          exit 1
