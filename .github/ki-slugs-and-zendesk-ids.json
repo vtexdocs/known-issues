@@ -2906,11 +2906,6 @@
   },
   {
     "locale": "en",
-    "slug": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
-    "internalReference": 328464
-  },
-  {
-    "locale": "en",
     "slug": "pickup-point-selector-search-will-not-working-with-enterreturn",
     "internalReference": 829955
   },
@@ -5073,6 +5068,11 @@
     "locale": "en",
     "slug": "no-delivery-window-can-be-created-due-to-inconsistence-in-estimatedate-and-lastdeliveryday-for-high-timecost",
     "internalReference": 995491
+  },
+  {
+    "locale": "en",
+    "slug": "pickup-point-options-in-the-checkout-shows-even-inactive-or-invalid-options",
+    "internalReference": 328464
   },
   {
     "locale": "en",
@@ -12426,11 +12426,6 @@
   },
   {
     "locale": "es",
-    "slug": "las-opciones-de-punto-de-recogida-en-el-proceso-de-pago-muestran-incluso-opciones-inactivas-o-no-validas",
-    "internalReference": 328464
-  },
-  {
-    "locale": "es",
     "slug": "las-opciones-y-los-precios-de-envio-no-siempre-se-muestran-en-la-lista-de-regalos-de-la-compra",
     "internalReference": 334500
   },
@@ -14538,6 +14533,11 @@
     "locale": "es",
     "slug": "las-etiquetas-de-punto-de-recogida-se-siguen-mostrando-en-la-politica-de-envios-tras-la-eliminacion",
     "internalReference": 1015158
+  },
+  {
+    "locale": "es",
+    "slug": "las-opciones-de-punto-de-recogida-en-el-proceso-de-pago-muestran-incluso-opciones-inactivas-o-no-validas",
+    "internalReference": 328464
   },
   {
     "locale": "es",
@@ -21341,11 +21341,6 @@
   },
   {
     "locale": "pt",
-    "slug": "as-opcoes-de-ponto-de-coleta-no-checkout-mostram-ate-mesmo-opcoes-inativas-ou-invalidas",
-    "internalReference": 328464
-  },
-  {
-    "locale": "pt",
     "slug": "as-opcoes-de-pup-nao-mudam-ao-trocar-o-codigo-postal-nas-lojas-sem-configuracao-de-geoposicionamento",
     "internalReference": 648604
   },
@@ -23908,6 +23903,11 @@
     "locale": "pt",
     "slug": "armazem-api-demonstra-o-ponto-de-retirada-eliminado-instore-warehouse",
     "internalReference": 573017
+  },
+  {
+    "locale": "pt",
+    "slug": "as-opcoes-de-ponto-de-coleta-no-checkout-mostram-ate-mesmo-opcoes-inativas-ou-invalidas",
+    "internalReference": 328464
   },
   {
     "locale": "pt",
