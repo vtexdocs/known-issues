@@ -12426,7 +12426,7 @@
   },
   {
     "locale": "es",
-    "slug": "las-opciones-del-punto-de-recogida-en-la-caja-muestran-incluso-las-opciones-inactivas-o-no-validas",
+    "slug": "las-opciones-de-punto-de-recogida-en-el-proceso-de-pago-muestran-incluso-opciones-inactivas-o-no-validas",
     "internalReference": 328464
   },
   {
@@ -21341,7 +21341,7 @@
   },
   {
     "locale": "pt",
-    "slug": "as-opcoes-de-pontos-de-retirada-na-caixa-mostram-ate-mesmo-opcoes-inativas-ou-invalidas",
+    "slug": "as-opcoes-de-ponto-de-coleta-no-checkout-mostram-ate-mesmo-opcoes-inativas-ou-invalidas",
     "internalReference": 328464
   },
   {
