@@ -10541,11 +10541,6 @@
   },
   {
     "locale": "es",
-    "slug": "es-posible-que-la-busqueda-en-el-catalogo-no-devuelva-los-productos-debido-a-un-problema-de-indexacion",
-    "internalReference": 1330325
-  },
-  {
-    "locale": "es",
     "slug": "es-posible-que-los-botones-no-funcionen-a-la-primera-en-fullcleanup-admin",
     "internalReference": 790828
   },
@@ -11068,6 +11063,11 @@
     "locale": "es",
     "slug": "las-funciones-los-que-vieron-esto-tambien-vieron-los-que-vieron-esto-tambien-compraron-y-los-que-compraron-esto-tambien-compraron-no-siempre-funcionan-como-se-espera",
     "internalReference": 712015
+  },
+  {
+    "locale": "es",
+    "slug": "las-inconsistencias-en-la-busqueda-del-catalogo-pueden-impedir-que-se-muestren-los-productos-debido-a-un-problema-de-indexacion",
+    "internalReference": 1330325
   },
   {
     "locale": "es",
@@ -19956,11 +19956,6 @@
   },
   {
     "locale": "pt",
-    "slug": "as-inconsistencias-da-pesquisa-de-catalogo-podem-nao-retornar-produtos-devido-a-um-problema-de-indexacao",
-    "internalReference": 1330325
-  },
-  {
-    "locale": "pt",
     "slug": "as-interacoes-entre-os-skus-de-gerenciamento-de-ofertas-nao-sao-estaveis",
     "internalReference": 745738
   },
@@ -20328,6 +20323,11 @@
     "locale": "pt",
     "slug": "inconsistencia-na-pesquisa-por-facetas-que-contem-resultados-com-valores-de-especificacao-elevados",
     "internalReference": 824198
+  },
+  {
+    "locale": "pt",
+    "slug": "inconsistencias-na-busca-do-catalogo-podem-impedir-a-exibicao-de-produtos-devido-a-um-problema-de-indexacao",
+    "internalReference": 1330325
   },
   {
     "locale": "pt",
