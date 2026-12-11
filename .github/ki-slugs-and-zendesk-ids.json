@@ -6381,6 +6381,11 @@
   },
   {
     "locale": "en",
+    "slug": "approved-payments-cancelled-after-redirect-when-checkout-cannot-read-the-transaction-intermittent-connectionrefused-to-payment-gateway",
+    "internalReference": 1495197
+  },
+  {
+    "locale": "en",
     "slug": "authorization-status-is-stuck-for-asynchronous-transactions-with-2-or-more-payments-when-the-first-one-is-canceled",
     "internalReference": 929517
   },
@@ -16901,6 +16906,11 @@
   },
   {
     "locale": "es",
+    "slug": "pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway",
+    "internalReference": 1495197
+  },
+  {
+    "locale": "es",
     "slug": "pagos-duplicados-con-la-misma-informacion",
     "internalReference": 1154246
   },
@@ -26313,6 +26323,11 @@
     "locale": "pt",
     "slug": "pagamento-recebido-durante-a-aprovacao-da-transacao",
     "internalReference": 1174379
+  },
+  {
+    "locale": "pt",
+    "slug": "pagamentos-aprovados-cancelados-apos-redirecionamento-quando-o-checkout-nao-consegue-ler-a-transacao-conexao-recusada-intermitente-ao-gateway-de-pagamento",
+    "internalReference": 1495197
   },
   {
     "locale": "pt",
