@@ -651,6 +651,11 @@
   },
   {
     "locale": "en",
+    "slug": "admin-filters-stuck-on-error-query",
+    "internalReference": 336435
+  },
+  {
+    "locale": "en",
     "slug": "admin-is-showing-image-extension-as-jpg-even-when-the-image-is-png",
     "internalReference": 516269
   },
@@ -11166,6 +11171,11 @@
   },
   {
     "locale": "es",
+    "slug": "los-filtros-de-administracion-se-quedan-atascados-en-una-consulta-de-error",
+    "internalReference": 336435
+  },
+  {
+    "locale": "es",
     "slug": "los-filtros-del-catalogo-tienen-un-tiempo-de-espera-agotado",
     "internalReference": 922350
   },
@@ -20653,6 +20663,11 @@
     "locale": "pt",
     "slug": "os-diacriticos-sao-removidos-no-catalogapi",
     "internalReference": 623345
+  },
+  {
+    "locale": "pt",
+    "slug": "os-filtros-administrativos-estao-travados-em-uma-consulta-de-erro",
+    "internalReference": 336435
   },
   {
     "locale": "pt",
