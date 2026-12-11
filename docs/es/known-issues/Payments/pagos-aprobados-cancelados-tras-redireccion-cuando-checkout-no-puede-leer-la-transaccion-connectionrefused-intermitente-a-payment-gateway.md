@@ -3,7 +3,7 @@ title: 'Pagos aprobados cancelados tras redirección cuando Checkout no puede le
 slug: pagos-aprobados-cancelados-tras-redireccion-cuando-checkout-no-puede-leer-la-transaccion-connectionrefused-intermitente-a-payment-gateway
 status: PUBLISHED
 createdAt: 2026-12-11T18:00:34.000Z
-updatedAt: 2026-12-11T18:00:34.000Z
+updatedAt: 2026-12-11T20:57:05.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
@@ -18,9 +18,11 @@ internalReference: 1495197
 
 ## Sumario
 
-Tras la aprobación de un pago por redirección por parte del conector, la función gatewayCallback de Checkout lee la transacción de la pasarela de pago (`GET /api/payments/pvt/transactions/{id}`). En ocasiones, esta solicitud se rechaza antes de llegar a la pasarela (Janus registra `ProxyError / ConnectionRefused` para la aplicación `payment`). Checkout no dispone de un mecanismo de reintento para esta lectura (`GetConnectorTransactionAsync`), por lo que trata el pedido como un error de creación y lo envía a cancelación. La orquestación de pedidos (`sos-wrk`) cancela entonces la transacción ya aprobada.
+Un pago redirigido, aprobado por el proveedor de pagos, recibe, segundos después, una solicitud de cancelación de la plataforma. En las interacciones de la transacción (Administración > Transacciones):
 
-Resultado esperado: el pedido se crea con el pago aprobado. Resultado real: el pedido y el pago se cancelan segundos después de la aprobación.
+Una aplicación externa solicitó la cancelación de esta transacción con ID = y valor RequestId = CANCELED_ORDER. Prioridad: predeterminada. Autor: vtex-service::sos-wrk::stable.
+
+Esto ocurre cuando la plataforma no logra comunicarse con la pasarela de pago al regresar el comprador de la página de pago. El pedido se cancela a pesar de que el pago fue aprobado.
 
 ## Simulación
 
