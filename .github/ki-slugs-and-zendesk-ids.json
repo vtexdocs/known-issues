@@ -5596,6 +5596,11 @@
   },
   {
     "locale": "en",
+    "slug": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign-may-generate-orders-without-sla",
+    "internalReference": 1495711
+  },
+  {
+    "locale": "en",
     "slug": "disqualification-of-seller-at-pickup-point-due-to-divergent-quantity-between-slas-at-checkout",
     "internalReference": 1228333
   },
@@ -15036,6 +15041,11 @@
   },
   {
     "locale": "es",
+    "slug": "shopee-la-actualizacion-de-stock-rechazada-debido-a-la-reserva-de-numero-de-stock-campana-puede-generar-pedidos-sin-sla",
+    "internalReference": 1495711
+  },
+  {
+    "locale": "es",
     "slug": "shopee-mapper-no-admite-categorias-dinamicas-atributos-que-desbloquean-subcategorias-adicionales-requeridas",
     "internalReference": 1427436
   },
@@ -24473,6 +24483,11 @@
     "locale": "pt",
     "slug": "o-status-do-pedido-da-amazon-nao-e-atualizado-ao-reprocessar-o-pedido-na-plataforma",
     "internalReference": 1119618
+  },
+  {
+    "locale": "pt",
+    "slug": "shopee-a-atualizacao-de-estoque-rejeitada-devido-ao-numero-de-estoque-reservado-campanha-pode-gerar-pedidos-sem-sla",
+    "internalReference": 1495711
   },
   {
     "locale": "pt",
