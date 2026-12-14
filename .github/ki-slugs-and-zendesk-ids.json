@@ -1971,6 +1971,11 @@
   },
   {
     "locale": "en",
+    "slug": "xml-files-with-multilanguage-feature-create-wrong-url-links",
+    "internalReference": 387383
+  },
+  {
+    "locale": "en",
     "slug": "xml-global-category-field-showing-the-information-defined-on-category-global-level",
     "internalReference": 282231
   },
@@ -11141,6 +11146,11 @@
   },
   {
     "locale": "es",
+    "slug": "los-archivos-xml-con-funcion-multilingue-crean-enlaces-url-incorrectos",
+    "internalReference": 387383
+  },
+  {
+    "locale": "es",
     "slug": "los-campos-de-texto-de-dimension-se-deseleccionan-durante-la-creacion-de-sku",
     "internalReference": 786048
   },
@@ -19933,6 +19943,11 @@
     "locale": "pt",
     "slug": "api-do-catalogo-criar-arquivo-sku-so-funciona-com-uma-url",
     "internalReference": 503153
+  },
+  {
+    "locale": "pt",
+    "slug": "arquivos-xml-com-recurso-multilingue-criam-links-de-url-incorretos",
+    "internalReference": 387383
   },
   {
     "locale": "pt",
