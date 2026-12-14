@@ -2846,6 +2846,11 @@
   },
   {
     "locale": "en",
+    "slug": "orders-blocked-in-carts-with-split-items-and-divergent-sla-options",
+    "internalReference": 1496069
+  },
+  {
+    "locale": "en",
     "slug": "orders-for-gift-items-arent-canceled-if-the-payment-is-refused-for-the-regular-items-order",
     "internalReference": 679598
   },
@@ -12691,6 +12696,11 @@
   },
   {
     "locale": "es",
+    "slug": "pedidos-bloqueados-en-carritos-con-articulos-divididos-y-opciones-de-sla-divergentes",
+    "internalReference": 1496069
+  },
+  {
+    "locale": "es",
     "slug": "pedidos-completos-con-error-en-creacion-por-fallo-en-gatewaycallbak",
     "internalReference": 416936
   },
@@ -22173,6 +22183,11 @@
     "locale": "pt",
     "slug": "os-valores-permitidos-do-anexo-nao-sao-atualizados-quando-ele-e-adicionado-aos-itens",
     "internalReference": 920970
+  },
+  {
+    "locale": "pt",
+    "slug": "pedidos-bloqueados-em-carrinhos-com-itens-divididos-e-opcoes-de-sla-divergentes",
+    "internalReference": 1496069
   },
   {
     "locale": "pt",
