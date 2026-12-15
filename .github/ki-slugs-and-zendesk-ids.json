@@ -661,6 +661,11 @@
   },
   {
     "locale": "en",
+    "slug": "admin-sku-inactive-sku-specification-values-can-be-selected-in-the-sku-form",
+    "internalReference": 1496242
+  },
+  {
+    "locale": "en",
     "slug": "advanced-searchs-file-import-not-functioning-on-catalog-filters",
     "internalReference": 1086454
   },
@@ -10098,6 +10103,11 @@
     "locale": "es",
     "slug": "actualizar-las-politicas-comerciales-disponibles-del-vendedor-no-activa-la-indexacion-automatica",
     "internalReference": 1041874
+  },
+  {
+    "locale": "es",
+    "slug": "administrador-sku-los-valores-de-especificacion-de-sku-inactivos-se-pueden-seleccionar-en-el-formulario-de-sku",
+    "internalReference": 1496242
   },
   {
     "locale": "es",
@@ -19923,6 +19933,11 @@
     "locale": "pt",
     "slug": "admin-esta-mostrando-a-extensao-da-imagem-como-jpg-mesmo-quando-a-imagem-e-png",
     "internalReference": 516269
+  },
+  {
+    "locale": "pt",
+    "slug": "administrador-sku-valores-de-especificacao-de-sku-inativos-podem-ser-selecionados-no-formulario-de-sku",
+    "internalReference": 1496242
   },
   {
     "locale": "pt",
