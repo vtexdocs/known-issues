@@ -3,7 +3,7 @@ title: 'Pedido preso em "Pagamento Pendente" após aprovação antifraude (fluxo
 slug: pedido-preso-em-pagamento-pendente-apos-aprovacao-antifraude-fluxo-de-pagamento-interrompido-em-risco-aprovado
 status: PUBLISHED
 createdAt: 2026-12-15T15:43:32.000Z
-updatedAt: 2026-12-15T15:43:32.000Z
+updatedAt: 2026-12-15T15:44:32.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
