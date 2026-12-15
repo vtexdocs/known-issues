@@ -3,7 +3,7 @@ title: 'El pedido se queda atascado en "Pago pendiente" tras la aprobación anti
 slug: el-pedido-se-queda-atascado-en-pago-pendiente-tras-la-aprobacion-antifraude-el-flujo-de-pago-se-detiene-en-riesgo-aprobado
 status: PUBLISHED
 createdAt: 2026-12-15T15:43:32.000Z
-updatedAt: 2026-12-15T15:43:32.000Z
+updatedAt: 2026-12-15T15:44:32.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
