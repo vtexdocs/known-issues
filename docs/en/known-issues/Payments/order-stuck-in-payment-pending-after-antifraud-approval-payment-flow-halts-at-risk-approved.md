@@ -3,7 +3,7 @@ title: 'Order stuck in Payment Pending after antifraud approval (payment flow ha
 slug: order-stuck-in-payment-pending-after-antifraud-approval-payment-flow-halts-at-risk-approved
 status: PUBLISHED
 createdAt: 2026-12-15T15:43:32.000Z
-updatedAt: 2026-12-15T15:43:32.000Z
+updatedAt: 2026-12-15T15:44:32.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
