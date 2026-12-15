@@ -5616,6 +5616,11 @@
   },
   {
     "locale": "en",
+    "slug": "shopee-trackinginvoice-not-sent-while-order-logistics-has-not-started",
+    "internalReference": 1496599
+  },
+  {
+    "locale": "en",
     "slug": "disqualification-of-seller-at-pickup-point-due-to-divergent-quantity-between-slas-at-checkout",
     "internalReference": 1228333
   },
@@ -15088,6 +15093,11 @@
     "locale": "es",
     "slug": "shopee-mapper-no-admite-categorias-dinamicas-atributos-que-desbloquean-subcategorias-adicionales-requeridas",
     "internalReference": 1427436
+  },
+  {
+    "locale": "es",
+    "slug": "shopee-no-se-ha-enviado-el-numero-de-seguimiento-ni-la-factura-mientras-no-se-haya-iniciado-la-logistica-del-pedido",
+    "internalReference": 1496599
   },
   {
     "locale": "es",
@@ -24578,6 +24588,11 @@
     "locale": "pt",
     "slug": "shopee-o-valor-da-protecao-do-produto-e-adicionado-ao-total-do-pedido-em-pedidos-integrados",
     "internalReference": 1468080
+  },
+  {
+    "locale": "pt",
+    "slug": "shopee-rastreamentonota-fiscal-nao-enviados-embora-a-logistica-do-pedido-ainda-nao-tenha-comecado",
+    "internalReference": 1496599
   },
   {
     "locale": "pt",
