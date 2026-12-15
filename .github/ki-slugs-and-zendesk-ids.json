@@ -7106,6 +7106,11 @@
   },
   {
     "locale": "en",
+    "slug": "order-stuck-in-payment-pending-after-antifraud-approval-payment-flow-halts-at-risk-approved",
+    "internalReference": 1496241
+  },
+  {
+    "locale": "en",
     "slug": "order-stuck-in-payment-pending-despite-approved-transaction-oms-reads-stale-status-when-processing-paymentapproved",
     "internalReference": 1456295
   },
@@ -16078,6 +16083,11 @@
     "locale": "es",
     "slug": "el-pedido-se-queda-atascado-en-estado-de-pago-pendiente-a-pesar-de-que-la-transaccion-fue-aprobada-el-sistema-de-gestion-de-pedidos-muestra-un-estado-obsoleto-al-procesar-el-pago-aprobado",
     "internalReference": 1456295
+  },
+  {
+    "locale": "es",
+    "slug": "el-pedido-se-queda-atascado-en-pago-pendiente-tras-la-aprobacion-antifraude-el-flujo-de-pago-se-detiene-en-riesgo-aprobado",
+    "internalReference": 1496241
   },
   {
     "locale": "es",
@@ -26398,6 +26408,11 @@
     "locale": "pt",
     "slug": "paypal-plus-transacoes-nao-sao-canceladas-com-sucesso",
     "internalReference": 316713
+  },
+  {
+    "locale": "pt",
+    "slug": "pedido-preso-em-pagamento-pendente-apos-aprovacao-antifraude-fluxo-de-pagamento-interrompido-em-risco-aprovado",
+    "internalReference": 1496241
   },
   {
     "locale": "pt",
