@@ -2,8 +2,8 @@
 title: 'Segment Cookie updated only after refreshing the page'
 slug: segment-cookie-updated-only-after-refreshing-the-page
 status: PUBLISHED
-createdAt: 2022-08-29T13:22:23.000Z
-updatedAt: 2024-01-10T17:17:57.000Z
+createdAt: 2022-08-29T16:22:23.000Z
+updatedAt: 2026-12-16T23:11:42.000Z
 contentType: knownIssue
 productTeam: Store Framework
 author: 2mXZkbi0oi061KicTExNjo
