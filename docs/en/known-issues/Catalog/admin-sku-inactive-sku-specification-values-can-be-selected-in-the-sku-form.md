@@ -3,7 +3,7 @@ title: 'Admin | SKU Inactive SKU specification values can be selected in the SKU
 slug: admin-sku-inactive-sku-specification-values-can-be-selected-in-the-sku-form
 status: PUBLISHED
 createdAt: 2026-12-15T15:44:42.000Z
-updatedAt: 2026-12-15T15:44:42.000Z
+updatedAt: 2026-12-16T17:07:28.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
@@ -16,7 +16,7 @@ internalReference: 1496242
 
 ## Summary
 
-In the SKU form in the Admin, only active specification values should be available for selection. However, inactive values appear in the dropdown list and can be selected.
+On the Catalog pages for specification fields (Catalog > Categories > SKU Fields), user may deactivate specification values of a SKU specification. However, inactive SKU specification values remain selectable on the dropdown list in the SKU forms in the Admin.
 
 ## Simulation
 
