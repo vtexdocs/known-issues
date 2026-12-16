@@ -15306,6 +15306,11 @@
   },
   {
     "locale": "es",
+    "slug": "el-pedido-se-encuentra-en-estado-de-pago-pendiente-debido-a-la-falta-de-notificacion-de-aprobacion-del-pago",
+    "internalReference": 1031035
+  },
+  {
+    "locale": "es",
     "slug": "el-plan-de-suscripcion-esta-atascado-en-la-importacion-despues-de-cargar-la-hoja-de-calculo-de-la-asociacion-de-skus",
     "internalReference": 571080
   },
@@ -15693,11 +15698,6 @@
     "locale": "es",
     "slug": "pedido-atascado-en-onordercompletedffm-cumplimiento-o-en-onordercompleted-mercado-incluso-despues-de-una-creacion-correcta-iscompleted-true",
     "internalReference": 1218615
-  },
-  {
-    "locale": "es",
-    "slug": "pedido-bloqueado-en-estado-pendiente-de-pago-por-falta-de-notificacion-de-pago-aprobado",
-    "internalReference": 1031035
   },
   {
     "locale": "es",
@@ -25081,6 +25081,11 @@
   },
   {
     "locale": "pt",
+    "slug": "o-pedido-esta-com-o-status-pagamento-pendente-devido-a-falta-de-notificacao-de-aprovacao-de-pagamento",
+    "internalReference": 1031035
+  },
+  {
+    "locale": "pt",
     "slug": "o-pedido-ficou-preso-em-um-status-intermediario-do-fluxo-de-trabalho-devido-a-uma-dessincronizacao-do-fluxo-de-trabalho",
     "internalReference": 1465447
   },
@@ -25228,11 +25233,6 @@
     "locale": "pt",
     "slug": "pedido-preso-em-onordercompletedffm-fulfillment-ou-onordercompleted-marketplace-mesmo-apos-a-criacao-bemsucedida-iscompleted-true",
     "internalReference": 1218615
-  },
-  {
-    "locale": "pt",
-    "slug": "pedido-preso-no-status-pendente-de-pagamento-devido-a-falta-de-notificacao-de-pagamento-aprovado",
-    "internalReference": 1031035
   },
   {
     "locale": "pt",
