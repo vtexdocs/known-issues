@@ -5996,6 +5996,11 @@
   },
   {
     "locale": "en",
+    "slug": "order-not-updated-after-sno-notifications-invoiced-status-tracking-data-and-return-invoice-not-propagated",
+    "internalReference": 1372902
+  },
+  {
+    "locale": "en",
     "slug": "order-refund-email-not-getting-sent-when-additional-amount-is-refunded-using-new-ui-oms",
     "internalReference": 563300
   },
@@ -6073,11 +6078,6 @@
     "locale": "en",
     "slug": "orders-stuck-in-verifying-invoice-or-cancel-and-seller-invoiced",
     "internalReference": 1465086
-  },
-  {
-    "locale": "en",
-    "slug": "orders-that-fail-to-reach-the-invoiced-status-even-after-the-invoice-has-been-correctly-entered",
-    "internalReference": 1372902
   },
   {
     "locale": "en",
@@ -15296,6 +15296,11 @@
   },
   {
     "locale": "es",
+    "slug": "el-pedido-no-se-actualizo-tras-las-notificaciones-de-sno-el-estado-de-la-factura-los-datos-de-seguimiento-y-la-factura-de-devolucion-no-se-propagaron",
+    "internalReference": 1372902
+  },
+  {
+    "locale": "es",
     "slug": "el-pedido-se-encuentra-atascado-en-un-estado-de-flujo-de-trabajo-intermedio-debido-a-una-desincronizacion-del-flujo-de-trabajo",
     "internalReference": 1465447
   },
@@ -15733,11 +15738,6 @@
     "locale": "es",
     "slug": "pedidos-el-vendedor-1-no-tiene-notificaciones-en-el-tipo-de-gancho-fromorders-para-el-pago-del-estado-aprobado",
     "internalReference": 640925
-  },
-  {
-    "locale": "es",
-    "slug": "pedidos-que-no-alcanzan-el-estado-facturado-incluso-despues-de-que-la-factura-se-haya-introducido-correctamente",
-    "internalReference": 1372902
   },
   {
     "locale": "es",
@@ -25216,6 +25216,11 @@
   },
   {
     "locale": "pt",
+    "slug": "pedido-nao-atualizado-apos-notificacoes-de-sno-status-de-faturado-dados-de-rastreamento-e-fatura-de-devolucao-nao-propagados",
+    "internalReference": 1372902
+  },
+  {
+    "locale": "pt",
     "slug": "pedido-preso-com-status-de-vendedor-cancellationrequestdeniedffm",
     "internalReference": 1004978
   },
@@ -25263,11 +25268,6 @@
     "locale": "pt",
     "slug": "pedidos-presos-no-status-de-cancelamento-no-atendimento-mas-com-o-marketplace-cancelado",
     "internalReference": 1198719
-  },
-  {
-    "locale": "pt",
-    "slug": "pedidos-que-nao-alcancam-o-status-faturado-mesmo-apos-a-fatura-ter-sido-inserida-corretamente",
-    "internalReference": 1372902
   },
   {
     "locale": "pt",
