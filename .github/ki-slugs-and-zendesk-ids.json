@@ -18661,7 +18661,7 @@
   },
   {
     "locale": "es",
-    "slug": "la-cookie-de-segmento-solo-se-actualiza-tras-actualizar-la-pagina",
+    "slug": "la-cookie-de-segment-se-actualiza-solo-despues-de-actualizar-la-pagina",
     "internalReference": 647116
   },
   {
@@ -28101,7 +28101,7 @@
   },
   {
     "locale": "pt",
-    "slug": "o-cookie-de-segmento-so-e-atualizado-apos-a-atualizacao-da-pagina",
+    "slug": "o-cookie-de-segmento-e-atualizado-somente-apos-a-atualizacao-da-pagina",
     "internalReference": 647116
   },
   {
