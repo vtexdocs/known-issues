@@ -3,7 +3,7 @@ title: 'Administrador | SKU Valores de especificação de SKU inativos podem ser
 slug: administrador-sku-valores-de-especificacao-de-sku-inativos-podem-ser-selecionados-no-formulario-de-sku
 status: PUBLISHED
 createdAt: 2026-12-15T15:44:42.000Z
-updatedAt: 2026-12-15T15:44:42.000Z
+updatedAt: 2026-12-16T17:07:28.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
@@ -18,13 +18,13 @@ internalReference: 1496242
 
 ## Sumário
 
-No formulário de SKU no painel de administração, somente os valores de especificação ativos devem estar disponíveis para seleção. No entanto, os valores inativos aparecem na lista suspensa e podem ser selecionados.
+Nas páginas do Catálogo para campos de especificação (Catálogo > Categorias > Campos de SKU), o usuário pode desativar os valores de especificação de uma SKU. No entanto, os valores de especificação de SKU inativos permanecem selecionáveis ​​na lista suspensa dos formulários de SKU no Painel de Administração.
 
 ## Simulação
 
 1. Certifique-se de ter uma especificação de SKU do tipo "Rádio" com valores inativos.
 
-2. No painel de administração, acesse **Catálogo > Produtos**.
+2. No Painel de Administração, acesse **Catálogo > Produtos**.
 
 3. Abra o formulário de SKU de uma SKU que utiliza essa especificação.
 
