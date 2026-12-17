@@ -3,14 +3,14 @@ title: 'Mis Tarjetas - La verificación de la transacción (AV) fue rechazada de
 slug: mis-tarjetas-la-verificacion-de-la-transaccion-av-fue-rechazada-debido-a-que-el-campo-del-telefono-siempre-esta-vacio-incluso-cuando-el-telefono-del-cliente-esta-registrado-en-el-perfil
 status: PUBLISHED
 createdAt: 2026-09-01T22:33:47.000Z
-updatedAt: 2026-09-01T22:36:41.000Z
+updatedAt: 2026-12-17T17:33:57.000Z
 contentType: knownIssue
 productTeam: Payments
 author: 2mXZkbi0oi061KicTExNjo
 tag: Payments
 slugEN: my-cards-verification-transaction-av-denied-due-to-phone-field-always-null-even-when-customers-phone-is-registered-in-profile
 locale: es
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1455107
 ---
 
