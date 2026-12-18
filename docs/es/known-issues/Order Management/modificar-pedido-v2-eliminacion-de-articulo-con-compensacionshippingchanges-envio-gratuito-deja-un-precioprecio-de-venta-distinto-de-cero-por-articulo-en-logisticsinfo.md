@@ -3,14 +3,14 @@ title: 'Modificar pedido V2: eliminación de artículo con compensaciónShipping
 slug: modificar-pedido-v2-eliminacion-de-articulo-con-compensacionshippingchanges-envio-gratuito-deja-un-precioprecio-de-venta-distinto-de-cero-por-articulo-en-logisticsinfo
 status: PUBLISHED
 createdAt: 2026-11-16T22:27:56.000Z
-updatedAt: 2026-11-16T22:27:56.000Z
+updatedAt: 2026-12-18T21:58:53.000Z
 contentType: knownIssue
 productTeam: Order Management
 author: 2mXZkbi0oi061KicTExNjo
 tag: Order Management
 slugEN: change-order-v2-item-removal-with-compensateshippingchanges-free-shipping-leaves-nonzero-pricesellingprice-per-item-in-logisticsinfo
 locale: es
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1485635
 ---
 
