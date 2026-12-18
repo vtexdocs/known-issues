@@ -3,14 +3,14 @@ title: 'Change Order V2 item removal with compensateShippingChanges + free shipp
 slug: change-order-v2-item-removal-with-compensateshippingchanges-free-shipping-leaves-nonzero-pricesellingprice-per-item-in-logisticsinfo
 status: PUBLISHED
 createdAt: 2026-11-16T22:27:56.000Z
-updatedAt: 2026-11-16T22:27:56.000Z
+updatedAt: 2026-12-18T21:58:53.000Z
 contentType: knownIssue
 productTeam: Order Management
 author: 2mXZkbi0oi061KicTExNjo
 tag: Order Management
 slugEN: change-order-v2-item-removal-with-compensateshippingchanges-free-shipping-leaves-nonzero-pricesellingprice-per-item-in-logisticsinfo
 locale: en
-kiStatus: Backlog
+kiStatus: Fixed
 internalReference: 1485635
 ---
 
