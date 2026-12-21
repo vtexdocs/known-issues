@@ -9616,6 +9616,11 @@
   },
   {
     "locale": "es",
+    "slug": "actualizacion-del-estado-de-las-solicitudes-de-fallos-de-las-organizaciones",
+    "internalReference": 1275305
+  },
+  {
+    "locale": "es",
     "slug": "b2b-bulk-import-no-valida-el-id-ya-en-uso",
     "internalReference": 1128764
   },
@@ -9688,11 +9693,6 @@
     "locale": "es",
     "slug": "error-en-el-recuento-de-la-cantidad-de-sku-en-el-proceso-de-pago-cuando-se-aplica-la-promocion-mas-por-menos-en-las-cotizaciones-b2b",
     "internalReference": 1281922
-  },
-  {
-    "locale": "es",
-    "slug": "fallo-en-la-actualizacion-del-estado-de-las-solicitudes-de-organizaciones",
-    "internalReference": 1275305
   },
   {
     "locale": "es",
@@ -19211,6 +19211,11 @@
   },
   {
     "locale": "pt",
+    "slug": "atualizacao-do-status-de-falhas-nas-solicitacoes-da-organizacao",
+    "internalReference": 1275305
+  },
+  {
+    "locale": "pt",
     "slug": "botao-com-formato-incorreto-na-interface-de-administracao-de-campos-personalizados-das-organizacoes-do-b2b-suite",
     "internalReference": 1421975
   },
@@ -19223,11 +19228,6 @@
     "locale": "pt",
     "slug": "erro-na-contagem-da-quantidade-de-skus-no-checkout-quando-a-promocao-mais-por-menos-e-aplicada-em-orcamentos-b2b",
     "internalReference": 1281922
-  },
-  {
-    "locale": "pt",
-    "slug": "falha-na-atualizacao-do-status-das-solicitacoes-das-organizacoes",
-    "internalReference": 1275305
   },
   {
     "locale": "pt",
