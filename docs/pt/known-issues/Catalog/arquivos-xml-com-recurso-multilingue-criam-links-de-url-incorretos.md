@@ -3,7 +3,7 @@ title: 'Arquivos XML com recurso multilíngue criam links de URL incorretos'
 slug: arquivos-xml-com-recurso-multilingue-criam-links-de-url-incorretos
 status: PUBLISHED
 createdAt: 2021-06-28T15:30:31.000Z
-updatedAt: 2026-12-22T16:34:01.000Z
+updatedAt: 2026-12-22T16:34:09.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
