@@ -3,7 +3,7 @@ title: 'Amazon SKU matching status reverts to "Pending review" after manual conf
 slug: amazon-sku-matching-status-reverts-to-pending-review-after-manual-confirmation
 status: PUBLISHED
 createdAt: 2026-08-10T22:33:52.000Z
-updatedAt: 2026-08-10T22:33:52.000Z
+updatedAt: 2026-12-22T15:47:29.000Z
 contentType: knownIssue
 productTeam: Marketplace Out
 author: 2mXZkbi0oi061KicTExNjo
