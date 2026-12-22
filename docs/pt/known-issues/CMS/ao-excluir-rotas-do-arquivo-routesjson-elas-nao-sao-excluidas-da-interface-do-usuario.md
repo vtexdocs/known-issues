@@ -1,9 +1,9 @@
 ---
-title: 'Ao excluir rotas do arquivo routes.json, elas não são excluídas da interface do usuário'
+title: 'Ao excluir rotas do arquivo routes.json, elas não são excluídas da interface do usuário.'
 slug: ao-excluir-rotas-do-arquivo-routesjson-elas-nao-sao-excluidas-da-interface-do-usuario
 status: PUBLISHED
-createdAt: 2025-10-16T20:34:34.000Z
-updatedAt: 2025-10-16T20:34:34.000Z
+createdAt: 2025-01-31T23:06:29.000Z
+updatedAt: 2026-12-22T17:13:38.000Z
 contentType: knownIssue
 productTeam: CMS
 author: 2mXZkbi0oi061KicTExNjo
@@ -18,23 +18,23 @@ internalReference: 1172460
 
 ## Sumário
 
+Quando uma rota declarada no arquivo `routes.json` do tema é removida ou renomeada, ela ainda pode ser listada em ****Administração > CMS > Páginas**** se a página tiver sido salva anteriormente pelo painel de administração. A página não pode ser excluída pela interface do usuário, pois a opção de exclusão não está disponível para rotas declaradas por aplicativos.
 
-Se você criar uma rota no arquivo `routes.json` do seu tema, a rota não será excluída do painel de administração.
 ## Simulação
 
+1. Declare uma rota no arquivo `routes.json` do seu tema e publique o tema.
 
-Crie uma página em seus temas no arquivo routes.json:
- ![](https://vtexhelp.zendesk.com/attachments/token/zoljY2X9GZ6NL4wUd10zoranp/?name=image.png)
+2. No painel de administração, abra a página em **CMS > Páginas**, altere o título ou as meta tags e salve.
 
-A página será criada corretamente no administrador:
- ![](https://vtexhelp.zendesk.com/attachments/token/n2RP165BLtHwdHRrscu0IwOTo/?name=image.png)
+3. Remova a rota do arquivo `routes.json` ou renomeie a chave, mantendo o mesmo caminho, e publique e instale a nova versão do tema.
 
-Se você excluir essa rota do tema, a referência do administrador ainda estará lá. Mas você ainda poderá editar as rotas no painel de administração.
+4. Volte para **CMS > Páginas**: a rota antiga ainda estará listada. Se a chave foi renomeada, as rotas antiga e nova serão listadas no mesmo caminho.
 
+A nova rota não herda o título e as meta tags salvas na rota antiga.
 
 ## Workaround
 
+Abra um chamado com o Suporte da VTEX solicitando a remoção da rota desatualizada, informando:
+- A URL da página no painel de administração.
 
-Você pode abrir um tíquete para a equipe de suporte solicitando a exclusão dessas rotas.
-
-
+Caso a rota tenha sido renomeada, salve uma cópia do título e das meta tags da página antiga para que você possa aplicá-las à nova após a remoção.
