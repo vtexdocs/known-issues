@@ -3,7 +3,7 @@ title: 'Amazon El estado de coincidencia de SKU vuelve a "Pendiente de revisión
 slug: amazon-el-estado-de-coincidencia-de-sku-vuelve-a-pendiente-de-revision-despues-de-la-confirmacion-manual
 status: PUBLISHED
 createdAt: 2026-08-10T22:33:52.000Z
-updatedAt: 2026-08-10T22:33:52.000Z
+updatedAt: 2026-12-22T15:47:29.000Z
 contentType: knownIssue
 productTeam: Marketplace Out
 author: 2mXZkbi0oi061KicTExNjo
