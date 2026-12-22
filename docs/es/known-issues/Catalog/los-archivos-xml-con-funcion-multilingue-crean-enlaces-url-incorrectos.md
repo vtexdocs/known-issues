@@ -3,14 +3,14 @@ title: 'Los archivos XML con función multilingüe crean enlaces URL incorrectos
 slug: los-archivos-xml-con-funcion-multilingue-crean-enlaces-url-incorrectos
 status: PUBLISHED
 createdAt: 2021-06-28T15:30:31.000Z
-updatedAt: 2026-12-14T18:49:17.000Z
+updatedAt: 2026-12-22T16:34:01.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
 tag: Catalog
 slugEN: xml-files-with-multilanguage-feature-create-wrong-url-links
 locale: es
-kiStatus: No Fix
+kiStatus: Fixed
 internalReference: 387383
 ---
 
