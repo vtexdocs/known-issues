@@ -3,7 +3,7 @@ title: 'XML files with multi-language feature create wrong URL links'
 slug: xml-files-with-multilanguage-feature-create-wrong-url-links
 status: PUBLISHED
 createdAt: 2021-06-28T15:30:31.000Z
-updatedAt: 2026-12-22T16:34:01.000Z
+updatedAt: 2026-12-22T16:34:09.000Z
 contentType: knownIssue
 productTeam: Catalog
 author: 2mXZkbi0oi061KicTExNjo
