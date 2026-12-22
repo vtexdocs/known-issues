@@ -2,8 +2,8 @@
 title: 'When deleting routes from the routes.json file they are not deleted from the UI'
 slug: when-deleting-routes-from-the-routesjson-file-they-are-not-deleted-from-the-ui
 status: PUBLISHED
-createdAt: 2025-10-16T20:34:36.471Z
-updatedAt: 2025-10-16T20:34:36.471Z
+createdAt: 2025-01-31T23:06:29.000Z
+updatedAt: 2026-12-22T17:13:38.000Z
 contentType: knownIssue
 productTeam: CMS
 author: 2mXZkbi0oi061KicTExNjo
@@ -16,25 +16,23 @@ internalReference: 1172460
 
 ## Summary
 
+When a route declared in the theme's `routes.json` file is removed or renamed, it may still be listed in ****Admin > CMS > Pages**** if the page was previously saved through the admin. The page cannot be deleted through the UI, since the delete option is not available for routes declared by apps.
 
-If you create a route in your theme's `routes.json` file, the route will not be deleted from the admin.
+## Simulation
 
-
-#### Simulation
-
-
-Create a page on your themes under the routes.json file:
- ![](https://vtexhelp.zendesk.com/attachments/token/zoljY2X9GZ6NL4wUd10zoranp/?name=image.png)
-
-The page will be correctly created on the admin:
- ![](https://vtexhelp.zendesk.com/attachments/token/n2RP165BLtHwdHRrscu0IwOTo/?name=image.png)
-
-If you delete that route from the theme, the admin reference will still be there. But you will still be able to edit the routes on the admin.
+1. Declare a route in your theme's `routes.json` file and release the theme.
+2. In the admin, open the page under **CMS > Pages**, change its title or meta tags, and save.
+3. Remove the route from `routes.json`, or rename its key while keeping the same path, then release and install the new theme version.
+4. Go back to **CMS > Pages**: the old route is still listed. If the key was renamed, both the old and new routes are listed under the same path.
 
 
-#### Workaround
+
+The new route does not inherit the title and meta tags saved in the old one.
+
+## Workaround
+
+Open a ticket with VTEX Support requesting the removal of the outdated route, informing:
+- The URL of the page in the admin.
 
 
-You can open a ticket to the support team asking to delete those routes.
-
-
+If the route was renamed, save a copy of the old page's title and meta tags so you can apply them to the new one after removal.
