@@ -3,7 +3,7 @@ title: 'Amazon O status de correspondÃªncia do SKU volta para "Aguardando revisÃ
 slug: amazon-o-status-de-correspondencia-do-sku-volta-para-aguardando-revisao-apos-confirmacao-manual
 status: PUBLISHED
 createdAt: 2026-08-10T22:33:52.000Z
-updatedAt: 2026-08-10T22:33:52.000Z
+updatedAt: 2026-12-22T15:47:29.000Z
 contentType: knownIssue
 productTeam: Marketplace Out
 author: 2mXZkbi0oi061KicTExNjo
