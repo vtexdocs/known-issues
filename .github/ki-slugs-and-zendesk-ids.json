@@ -3911,11 +3911,6 @@
   },
   {
     "locale": "en",
-    "slug": "mercado-livre-error-40000-40007-after-clicking-the-button-to-publish-in-the-buybox-catalog",
-    "internalReference": 1122911
-  },
-  {
-    "locale": "en",
     "slug": "mercado-livre-error-downloading-invoices-in-the-invoices-module",
     "internalReference": 1087545
   },
@@ -5543,6 +5538,11 @@
     "locale": "en",
     "slug": "mercado-livre-ads-incorrectly-recreated-as-crossdocking-for-full-skus-with-zero-stock",
     "internalReference": 1440697
+  },
+  {
+    "locale": "en",
+    "slug": "mercado-livre-error-40000-40007-after-clicking-the-button-to-publish-in-the-buybox-catalog",
+    "internalReference": 1122911
   },
   {
     "locale": "en",
@@ -13411,11 +13411,6 @@
   },
   {
     "locale": "es",
-    "slug": "mercado-livre-error-40000-40007-despues-de-hacer-clic-en-el-boton-para-publicar-en-el-catalogo-buybox",
-    "internalReference": 1122911
-  },
-  {
-    "locale": "es",
     "slug": "mercado-livre-error-al-descargar-facturas-en-el-modulo-facturas",
     "internalReference": 1087545
   },
@@ -15038,6 +15033,11 @@
     "locale": "es",
     "slug": "mercado-livre-el-pedido-no-se-puede-reprocesar-cuando-se-cancela-el-envio-errunavailablesla",
     "internalReference": 1442735
+  },
+  {
+    "locale": "es",
+    "slug": "mercado-livre-error-40000-40007-despues-de-hacer-clic-en-el-boton-para-publicar-en-el-catalogo-buybox",
+    "internalReference": 1122911
   },
   {
     "locale": "es",
@@ -22826,11 +22826,6 @@
   },
   {
     "locale": "pt",
-    "slug": "mercado-livre-erro-40000-40007-apos-clicar-no-botao-para-publicar-no-catalogo-buybox",
-    "internalReference": 1122911
-  },
-  {
-    "locale": "pt",
     "slug": "mercado-livre-erro-ao-baixar-faturas-no-modulo-faturas",
     "internalReference": 1087545
   },
@@ -24528,6 +24523,11 @@
     "locale": "pt",
     "slug": "mercado-livre-dimensoes-das-embalagens-agora-sao-obrigatorias-para-itens-me1-no-mercado-livre",
     "internalReference": 1474056
+  },
+  {
+    "locale": "pt",
+    "slug": "mercado-livre-erro-40000-40007-apos-clicar-no-botao-para-publicar-no-catalogo-buybox",
+    "internalReference": 1122911
   },
   {
     "locale": "pt",
