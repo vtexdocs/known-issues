@@ -5571,6 +5571,11 @@
   },
   {
     "locale": "en",
+    "slug": "mercado-livre-sale-fee-salefee-is-empty-in-some-orders",
+    "internalReference": 1499973
+  },
+  {
+    "locale": "en",
     "slug": "netshoes-main-image-not-respected",
     "internalReference": 1220978
   },
@@ -15051,6 +15056,11 @@
   },
   {
     "locale": "es",
+    "slug": "mercado-livre-la-tarifa-de-venta-salefee-esta-vacia-en-algunos-pedidos",
+    "internalReference": 1499973
+  },
+  {
+    "locale": "es",
     "slug": "mercado-livre-las-dimensiones-del-paquete-ahora-son-obligatorias-para-los-articulos-me1-en-mercado-livre",
     "internalReference": 1474056
   },
@@ -24513,6 +24523,11 @@
     "locale": "pt",
     "slug": "magazine-luiza-pedidos-aguardando-autorizacao-de-envio-mesmo-se-aprovados-pelo-marketplace",
     "internalReference": 1200833
+  },
+  {
+    "locale": "pt",
+    "slug": "mercado-livre-a-taxa-de-venda-salefee-esta-vazia-em-alguns-pedidos",
+    "internalReference": 1499973
   },
   {
     "locale": "pt",
