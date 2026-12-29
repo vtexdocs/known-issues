@@ -5436,6 +5436,11 @@
   },
   {
     "locale": "en",
+    "slug": "amazon-shipping-confirmation-is-not-sent-and-no-error-is-shown-in-bridge-when-the-invoice-items-dont-match-the-order-items",
+    "internalReference": 1482337
+  },
+  {
+    "locale": "en",
     "slug": "amazon-silent-error-when-connecting-amazon-integration",
     "internalReference": 1454182
   },
@@ -5443,11 +5448,6 @@
     "locale": "en",
     "slug": "amazon-sku-matching-status-reverts-to-pending-review-after-manual-confirmation",
     "internalReference": 1446100
-  },
-  {
-    "locale": "en",
-    "slug": "amazon-tracking-failure-is-not-displayed-in-bridge-when-the-invoice-items-dont-match-the-order-items",
-    "internalReference": 1482337
   },
   {
     "locale": "en",
@@ -14896,11 +14896,6 @@
   },
   {
     "locale": "es",
-    "slug": "amazon-el-error-de-seguimiento-no-se-muestra-en-bridge-cuando-los-articulos-de-la-factura-no-coinciden-con-los-articulos-del-pedido",
-    "internalReference": 1482337
-  },
-  {
-    "locale": "es",
     "slug": "amazon-el-estado-de-coincidencia-de-sku-vuelve-a-pendiente-de-revision-despues-de-la-confirmacion-manual",
     "internalReference": 1446100
   },
@@ -14938,6 +14933,11 @@
     "locale": "es",
     "slug": "amazon-los-sku-inactivos-o-que-no-cumplen-con-la-politica-comercial-permanecen-publicados-coincidencianuevo-listado-en-amazon-despues-de-que-el-conector-los-envia",
     "internalReference": 1440366
+  },
+  {
+    "locale": "es",
+    "slug": "amazon-no-se-envia-la-confirmacion-de-envio-y-no-se-muestra-ningun-error-en-bridge-cuando-los-articulos-de-la-factura-no-coinciden-con-los-articulos-del-pedido",
+    "internalReference": 1482337
   },
   {
     "locale": "es",
@@ -24406,7 +24406,7 @@
   },
   {
     "locale": "pt",
-    "slug": "a-falha-de-rastreamento-da-amazon-nao-e-exibida-no-bridge-quando-os-itens-da-fatura-nao-correspondem-aos-itens-do-pedido",
+    "slug": "amazon-a-confirmacao-de-envio-nao-e-enviada-e-nenhum-erro-e-exibido-no-bridge-quando-os-itens-da-fatura-nao-correspondem-aos-itens-do-pedido",
     "internalReference": 1482337
   },
   {
