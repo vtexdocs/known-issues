@@ -5616,6 +5616,11 @@
   },
   {
     "locale": "en",
+    "slug": "shopee-stock-and-price-not-updated-on-active-listings-produto-em-status-invalido-na-shopee",
+    "internalReference": 1500399
+  },
+  {
+    "locale": "en",
     "slug": "shopee-stock-update-rejected-due-to-reserve-stock-number-campaign-may-generate-orders-without-sla",
     "internalReference": 1495711
   },
@@ -15121,6 +15126,11 @@
   },
   {
     "locale": "es",
+    "slug": "shopee-stock-y-precio-no-actualizados-en-listados-activos-produto-em-status-invalido-na-shopee",
+    "internalReference": 1500399
+  },
+  {
+    "locale": "es",
     "slug": "sincronizacion-del-catalogo-bloqueada-debido-a-un-exceso-de-atributos-de-variacion",
     "internalReference": 1227978
   },
@@ -24608,6 +24618,11 @@
     "locale": "pt",
     "slug": "shopee-erro-ao-atualizar-a-politica-comercial-na-configuracao-do-cartao-de-integracao",
     "internalReference": 1236034
+  },
+  {
+    "locale": "pt",
+    "slug": "shopee-estoque-e-preco-nao-atualizados-nos-anuncios-ativos-produto-em-status-invalido-na-shopee",
+    "internalReference": 1500399
   },
   {
     "locale": "pt",
