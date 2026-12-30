@@ -1431,6 +1431,11 @@
   },
   {
     "locale": "en",
+    "slug": "more-for-less-promotions-restricted-by-collection-apply-to-skus-whose-id-matches-the-collection-id",
+    "internalReference": 1500588
+  },
+  {
+    "locale": "en",
     "slug": "moving-categories-does-not-update-the-department-id-on-the-products",
     "internalReference": 316694
   },
@@ -11176,6 +11181,11 @@
   },
   {
     "locale": "es",
+    "slug": "las-promociones-mas-por-menos-restringidas-por-coleccion-se-aplican-a-los-sku-cuyo-id-coincide-con-el-id-de-la-coleccion",
+    "internalReference": 1500588
+  },
+  {
+    "locale": "es",
     "slug": "las-tiendas-heredadas-redirigen-a-una-categoria-vacia-cuando-solo-hay-productos-similares",
     "internalReference": 1413684
   },
@@ -20118,6 +20128,11 @@
     "locale": "pt",
     "slug": "as-promocoes-de-reembolso-nao-consideram-os-itens-removidos-dos-pedidos",
     "internalReference": 1019864
+  },
+  {
+    "locale": "pt",
+    "slug": "as-promocoes-mais-por-menos-restritas-por-colecao-aplicamse-aos-skus-cujo-id-corresponde-ao-id-da-colecao",
+    "internalReference": 1500588
   },
   {
     "locale": "pt",
