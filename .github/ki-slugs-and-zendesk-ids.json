@@ -1431,11 +1431,6 @@
   },
   {
     "locale": "en",
-    "slug": "more-for-less-promotions-restricted-by-collection-apply-to-skus-whose-id-matches-the-collection-id",
-    "internalReference": 1500588
-  },
-  {
-    "locale": "en",
     "slug": "moving-categories-does-not-update-the-department-id-on-the-products",
     "internalReference": 316694
   },
@@ -8436,6 +8431,11 @@
   },
   {
     "locale": "en",
+    "slug": "more-for-less-promotions-restricted-by-collection-apply-to-skus-whose-id-matches-the-collection-id",
+    "internalReference": 1500588
+  },
+  {
+    "locale": "en",
     "slug": "multiple-sku-promotion-api-not-working",
     "internalReference": 729990
   },
@@ -11178,11 +11178,6 @@
     "locale": "es",
     "slug": "las-promociones-de-devolucion-de-dinero-no-tienen-en-cuenta-los-articulos-retirados-de-los-pedidos",
     "internalReference": 1019864
-  },
-  {
-    "locale": "es",
-    "slug": "las-promociones-mas-por-menos-restringidas-por-coleccion-se-aplican-a-los-sku-cuyo-id-coincide-con-el-id-de-la-coleccion",
-    "internalReference": 1500588
   },
   {
     "locale": "es",
@@ -18091,6 +18086,11 @@
   },
   {
     "locale": "es",
+    "slug": "las-promociones-mas-por-menos-restringidas-por-coleccion-se-aplican-a-los-sku-cuyo-id-coincide-con-el-id-de-la-coleccion",
+    "internalReference": 1500588
+  },
+  {
+    "locale": "es",
     "slug": "las-promociones-mas-por-menos-se-aplican-incorrectamente-a-cantidades-solapadas",
     "internalReference": 1149846
   },
@@ -20128,11 +20128,6 @@
     "locale": "pt",
     "slug": "as-promocoes-de-reembolso-nao-consideram-os-itens-removidos-dos-pedidos",
     "internalReference": 1019864
-  },
-  {
-    "locale": "pt",
-    "slug": "as-promocoes-mais-por-menos-restritas-por-colecao-aplicamse-aos-skus-cujo-id-corresponde-ao-id-da-colecao",
-    "internalReference": 1500588
   },
   {
     "locale": "pt",
@@ -27443,6 +27438,11 @@
     "locale": "pt",
     "slug": "as-promocoes-mais-por-menos-estao-sendo-aplicadas-incorretamente-a-quantidades-sobrepostas",
     "internalReference": 1149846
+  },
+  {
+    "locale": "pt",
+    "slug": "as-promocoes-mais-por-menos-restritas-por-colecao-aplicamse-aos-skus-cujo-id-corresponde-ao-id-da-colecao",
+    "internalReference": 1500588
   },
   {
     "locale": "pt",
